@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 12:38 UTC",
+  "generatedAt": "2026-11-29 12:51 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
     "regular": 147.9,
@@ -8,7 +8,7 @@
   },
   "history": {
     "labels": [
-      "Nov 28"
+      "Nov 29"
     ],
     "regular": [
       147.9
@@ -22,13 +22,13 @@
   },
   "prediction": {
     "labels": [
-      "Nov 29",
       "Nov 30",
       "Dec 01",
       "Dec 02",
       "Dec 03",
       "Dec 04",
-      "Dec 05"
+      "Dec 05",
+      "Dec 06"
     ],
     "regular": [
       147.9,
@@ -60,11 +60,11 @@
   },
   "news": [
     {
-      "title": "Oil Prices Flat After Iran Says Dozens of Vessels are Crossing Hormuz - EnergyNow",
-      "source": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0stUmlZMDRFOU5FZU9BNnN0bmpNOEZyQm9PS2t6UHdWY3ctRlVZc3VyZ1dfaTZCdlRveFBlaWt0YWpwR1VVSmFzQVhVV0N1dTA1UVJvSmQtVkhrWVBRUXdCZGtYTlhUT0o3aGJYUjllV2phNEtIbzk2bHhja0NKeDh1UmtaV2VFdndHYThvdzNqSjAtRml2bXEtVTVUeHNF?oc=5",
-      "description": "Oil Prices Flat After Iran Says Dozens of Vessels are Crossing Hormuz EnergyNow",
-      "publishedAt": "Mon, 23 Nov 2026 13:05:03 GMT",
+      "title": "Oil prices are again rising - here’s why - CTV News",
+      "source": "CTV News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjNLRXNTQ254SDVSZy0xZVJpcllLTzNhZ3YteEJzXy1IRHBsOEhlTTZSdkZHYlNLcEFjTXpMa29odWRxTV84Qzh2dW84MjJMWWFFNUtTMXYwQW42TG01YktzZ2F4MlpVczJyNGNWMGlwN2J3Z0xvaldpMS1xWGo2SQ?oc=5",
+      "description": "Oil prices are again rising - here’s why CTV News",
+      "publishedAt": "Fri, 27 Nov 2026 18:27:49 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -96,11 +96,11 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices near three-month lows as rising supply offsets Hormuz threat - BOE Report",
-      "source": "BOE Report",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNndBd0pjT3BmcXVIckZNVGNqSkpSZjlFX25QNHNXaGdicXlIYXFNLV9oUEJabC11ZjdtU21ITzhiYWlOZnUwdzVZME1ZWjZOeTQ1Yl9peXR1RElNNXpINFEyZTZZYVpGbEE5S3FXNkFVWjVvaGdXZWhLeW9FckVUZGtxU3NzT1FLYlNibHJXQ25vcTc1bWdWa1ZzU0ZVMy1USG85VXJUdXXSAa4BQVVfeXFMTk5kRHh6NjgxTjB4YXNRUlRoclBSRTAyb3RpRFlWbzdlMUEyVzJNbzBCejNvR0x2aHBQb3EzQ1VDTmx1cGcwaXo3d2NWQ3VRa1pLUy1jdkhlY3VlS29GQzVaNlpVVDNSQ1JGTkhadTY2OE1ZRnV2Z1c0STE2UUFuMGc3NE56Tzk1cXVxTjFUTU85WWxfZjN5RDUtbnFJbWVkUUlrQ2ViaUktdFBTMUN3?oc=5",
-      "description": "Oil prices near three-month lows as rising supply offsets Hormuz threat BOE Report",
-      "publishedAt": "Tue, 24 Nov 2026 05:13:43 GMT",
+      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
+      "description": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting WSJ",
+      "publishedAt": "Fri, 27 Nov 2026 20:31:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -114,11 +114,20 @@
       "impact": "medium"
     },
     {
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
-      "description": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting WSJ",
-      "publishedAt": "Fri, 27 Nov 2026 20:31:00 GMT",
+      "title": "Oil Prices Climb as Middle East Supply Threats Put Brent Near $97 and WTI Above $85 Ahead of OPEC+ Meeting - EnergyNow",
+      "source": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVXRib1dLOFZqQ0ozcE5tdzJLTUNLbHB4RTNWS2Q4OGRucFdkak9vbzRTLWhpam4wbmR0NjdTbnh4VnBVb3NhbEJpYTI4N1JRQlcwWGJoWW94bG1mYUV6VXYzMHUxX3VRWmN1WTdkVnFEOUxPaXlCOTkxNndfdjdXUGd5QldXVXB6alQ1Z3BldUpKV19VQjRUOWRfcnlpeHNUXzE1YTJqXzk3a3BlbG1CeVJyUHlQRTRBTHBqV21Qaml3cVRjMDUzN1VCQ3pGdw?oc=5",
+      "description": "Oil Prices Climb as Middle East Supply Threats Put Brent Near $97 and WTI Above $85 Ahead of OPEC+ Meeting EnergyNow",
+      "publishedAt": "Fri, 27 Nov 2026 11:26:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of November 24, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncUM2OUctaFFjU2NqYmpUN1A5TGFsZnFHR3MtTWFqUWdRZzFnYU9mdTY3b3JCOFJjcnpzMUExblM5OFV0eGhSS0k5TVNiUDIwVGFWb3dOTG9xNG9PQlFmNU9B?oc=5",
+      "description": "Current price of oil as of November 24, 2026 Fortune",
+      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -137,15 +146,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGl4Nzdfc01ReTB5TnAxUkVLTXlaRVFvbGM5aTZDOEtVUXlrVDQtMHJwcWh2WldoMnVyb0QxU1pEQUoyN09sNU1SZXR3NVUzdTZXeWpkdGNTZW95MUtmdjV3dWFxTEZsRW5WUlF1djVTTWZxUGVxcHhPNEptMnBEcmZ0MURhX0JxTDFqc19HblpWd2hLSEs5SXRYTXB6bzFwNzZqOUFTc1ZOM3ItVDFZWmM2a0R5YkxsdnlsMTZWQ1ZEUQ?oc=5",
       "description": "Oil prices rise after Houthis claim attack on Saudi refinery Reuters",
       "publishedAt": "Wed, 25 Nov 2026 20:57:17 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices are again rising - here’s why - CTV News",
-      "source": "CTV News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjNLRXNTQ254SDVSZy0xZVJpcllLTzNhZ3YteEJzXy1IRHBsOEhlTTZSdkZHYlNLcEFjTXpMa29odWRxTV84Qzh2dW84MjJMWWFFNUtTMXYwQW42TG01YktzZ2F4MlpVczJyNGNWMGlwN2J3Z0xvaldpMS1xWGo2SQ?oc=5",
-      "description": "Oil prices are again rising - here’s why CTV News",
-      "publishedAt": "Fri, 27 Nov 2026 18:27:49 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
