@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 12:51 UTC",
+  "generatedAt": "2026-11-30 14:47 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
     "regular": 147.9,
@@ -8,7 +8,7 @@
   },
   "history": {
     "labels": [
-      "Nov 29"
+      "Nov 30"
     ],
     "regular": [
       147.9
@@ -22,13 +22,13 @@
   },
   "prediction": {
     "labels": [
-      "Nov 30",
       "Dec 01",
       "Dec 02",
       "Dec 03",
       "Dec 04",
       "Dec 05",
-      "Dec 06"
+      "Dec 06",
+      "Dec 07"
     ],
     "regular": [
       147.9,
@@ -60,11 +60,11 @@
   },
   "news": [
     {
-      "title": "Oil prices are again rising - here’s why - CTV News",
-      "source": "CTV News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjNLRXNTQ254SDVSZy0xZVJpcllLTzNhZ3YteEJzXy1IRHBsOEhlTTZSdkZHYlNLcEFjTXpMa29odWRxTV84Qzh2dW84MjJMWWFFNUtTMXYwQW42TG01YktzZ2F4MlpVczJyNGNWMGlwN2J3Z0xvaldpMS1xWGo2SQ?oc=5",
-      "description": "Oil prices are again rising - here’s why CTV News",
-      "publishedAt": "Fri, 27 Nov 2026 18:27:49 GMT",
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting - CNBC",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
+      "description": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting CNBC",
+      "publishedAt": "Mon, 30 Nov 2026 09:24:57 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -78,33 +78,6 @@
       "impact": "medium"
     },
     {
-      "title": "Charts of the week: Oil prices could swing Alberta’s deficit to surplus - The Hub | More Signal. Less Noise.",
-      "source": "The Hub | More Signal. Less Noise.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUW9ySGw5clZDdXpUaTJjNllsT29XYzRPWUxtNGhSZDB5U1M1MWxhREpxT1ZLb2QwMEZUbWJuMllEdkVIVi1JcUVubGc1U3FFVDhaRFdLUm5VanpLZEhrMk01MjJ1cnh2ejVpUUh1UV9NQmFidVJ6TFpGRE5NUTA3YVNVUUxhWFlsVTdURDdvbjBwWHkyVFR2SURUc1dIVTV1?oc=5",
-      "description": "Charts of the week: Oil prices could swing Alberta’s deficit to surplus The Hub | More Signal. Less Noise.",
-      "publishedAt": "Fri, 27 Nov 2026 20:06:10 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil price surge expected to flip Alberta's projected $9.4B deficit into $8.5B surplus - CBC",
-      "source": "CBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsTTdJZ1FjSWxTTl9UNE1sbkVTMERhek8yTWFoX2toNkt6QjBia0JMN3ZCODI0bEQ5dEhXaFUwQmlBc2hMbkl2bEN4RTV4UXc3Q0g4QXFyZXRvdlRIMlFkSUc2WnJQVmZoLXpPSkV0X0tpT09UbXNsUElOVUN1Mms?oc=5",
-      "description": "Oil price surge expected to flip Alberta's projected $9.4B deficit into $8.5B surplus CBC",
-      "publishedAt": "Thu, 26 Nov 2026 22:17:39 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
-      "description": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting WSJ",
-      "publishedAt": "Fri, 27 Nov 2026 20:31:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
       "title": "High oil prices, Canadian producers and pipeline access - Fraser Institute",
       "source": "Fraser Institute",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUFGSFluYkpJLWtZbTBHMkJwZ3E5TkJQNlNnOGVERUU3cWJUM0xPVVQwMlBCMTdROUZGdWE1aWs3X1Y3UEVzY3Q1UEhyMGlxUHMtSF9NWWVqMk1JTU9UelMtOE9YZjM3LWtVUThpbXlwS1hSMlFBNFNicmZoSFJ4V1M0TVUtT3JReV9NSVB5Y0g5b09OX1dOYnVYRmJHQQ?oc=5",
@@ -114,20 +87,20 @@
       "impact": "medium"
     },
     {
+      "title": "Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkRJdUt0LVhZdzVhR0RpSnN6RWh6cDdGQVhOUU9vNENLN0hnSXB1YXJFU01rMzZBaXhuelM3ODlra1hKdnRxcnYweGNRSmFmSEpnMzJSQWxkOXZqZVM3NjBrZ2UwQS1PQS12di1uaHFUQWJRZHE2aHhxMnlLcVJ5Z3owcXd2WTV4NFJQSUM0SWplUVA5bW80ZU9fdDYzV1Z5QnFvcW1kdlhPMW8xc2JRQnVJc19mZw?oc=5",
+      "description": "Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks WSJ",
+      "publishedAt": "Mon, 23 Nov 2026 21:08:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
       "title": "Oil Prices Climb as Middle East Supply Threats Put Brent Near $97 and WTI Above $85 Ahead of OPEC+ Meeting - EnergyNow",
       "source": "EnergyNow",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVXRib1dLOFZqQ0ozcE5tdzJLTUNLbHB4RTNWS2Q4OGRucFdkak9vbzRTLWhpam4wbmR0NjdTbnh4VnBVb3NhbEJpYTI4N1JRQlcwWGJoWW94bG1mYUV6VXYzMHUxX3VRWmN1WTdkVnFEOUxPaXlCOTkxNndfdjdXUGd5QldXVXB6alQ1Z3BldUpKV19VQjRUOWRfcnlpeHNUXzE1YTJqXzk3a3BlbG1CeVJyUHlQRTRBTHBqV21Qaml3cVRjMDUzN1VCQ3pGdw?oc=5",
       "description": "Oil Prices Climb as Middle East Supply Threats Put Brent Near $97 and WTI Above $85 Ahead of OPEC+ Meeting EnergyNow",
       "publishedAt": "Fri, 27 Nov 2026 11:26:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Current price of oil as of November 24, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncUM2OUctaFFjU2NqYmpUN1A5TGFsZnFHR3MtTWFqUWdRZzFnYU9mdTY3b3JCOFJjcnpzMUExblM5OFV0eGhSS0k5TVNiUDIwVGFWb3dOTG9xNG9PQlFmNU9B?oc=5",
-      "description": "Current price of oil as of November 24, 2026 Fortune",
-      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -146,6 +119,33 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGl4Nzdfc01ReTB5TnAxUkVLTXlaRVFvbGM5aTZDOEtVUXlrVDQtMHJwcWh2WldoMnVyb0QxU1pEQUoyN09sNU1SZXR3NVUzdTZXeWpkdGNTZW95MUtmdjV3dWFxTEZsRW5WUlF1djVTTWZxUGVxcHhPNEptMnBEcmZ0MURhX0JxTDFqc19HblpWd2hLSEs5SXRYTXB6bzFwNzZqOUFTc1ZOM3ItVDFZWmM2a0R5YkxsdnlsMTZWQ1ZEUQ?oc=5",
       "description": "Oil prices rise after Houthis claim attack on Saudi refinery Reuters",
       "publishedAt": "Wed, 25 Nov 2026 20:57:17 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of November 24, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncUM2OUctaFFjU2NqYmpUN1A5TGFsZnFHR3MtTWFqUWdRZzFnYU9mdTY3b3JCOFJjcnpzMUExblM5OFV0eGhSS0k5TVNiUDIwVGFWb3dOTG9xNG9PQlFmNU9B?oc=5",
+      "description": "Current price of oil as of November 24, 2026 Fortune",
+      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Gasoline Prices Are Slower To Fall Than Rise - Forbes",
+      "source": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHhkamhkbU9OcWdWZXhEQ2VWRkkxMExzdWJaRzZQb1BhWkQzMm8ybjVXaGRJT0JLU1l5MW9aZ1dUTkx2MzE1XzBTWERTWGlhM0J0dEpBa3JGRW9tTjB5SjZ1VkpJTzZpOTlvaXgwMDRqSEY5VWFhVDJxcEhrLXhPVklNNUZsUDlTN1NPbFM1VEdTY3I4MlRCNUhwSXU5TWc?oc=5",
+      "description": "Gasoline Prices Are Slower To Fall Than Rise Forbes",
+      "publishedAt": "Tue, 24 Nov 2026 13:10:02 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
+      "description": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting WSJ",
+      "publishedAt": "Fri, 27 Nov 2026 20:31:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
