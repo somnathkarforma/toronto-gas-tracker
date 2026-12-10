@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 17:33 UTC",
+  "generatedAt": "2026-12-10 19:07 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
     "regular": 149.9,
@@ -8,7 +8,7 @@
   },
   "history": {
     "labels": [
-      "Dec 09"
+      "Dec 10"
     ],
     "regular": [
       149.9
@@ -22,13 +22,13 @@
   },
   "prediction": {
     "labels": [
-      "Dec 10",
       "Dec 11",
       "Dec 12",
       "Dec 13",
       "Dec 14",
       "Dec 15",
-      "Dec 16"
+      "Dec 16",
+      "Dec 17"
     ],
     "regular": [
       149.9,
@@ -60,15 +60,6 @@
   },
   "news": [
     {
-      "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckJjSE5rQ2p3VFQ4RURQLW1ISVRjdHZmaXhBM0JVUUQwZm5zY2twQlppSDByWEZfVkttTEt1WFdfb1VIU0hNWG1GTEp3SnhtMlNDdEIzLVpxWXBoa2VsOEljVzBYcUlUM3lmcVU1WXpmX2JrclF4QVE3TDZfOFBXa2pPSEFiSXFYdkFiaVV3cVB1aENXblhOaThoMkxMUTdxNTktOXZTXzhyRXZSLVE?oc=5",
-      "description": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions WSJ",
-      "publishedAt": "Wed, 09 Dec 2026 06:40:17 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
       "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1QxUEpqam84M083UFVSRDhZWXVrMVBGMGJHVEF6T09wTVBDbGJTSmhmcEs4b1VnNEFsak1pNnNXb2k3X01zSHBwY3hwV05pbEdNMDdPX05rRkpIQ2FiVW1wY1JXM3IxYzVoRmxZWTlMdF96dzdCWGFJaWdqeW1kTFdtR1J0akNBRmhlYUxVUGZhbkcwYkxHVjh6dEJodnowbGfSAacBQVVfeXFMUHBGVmt4VHcyQmZmT0xkOEZxNVZXcWk3Wk02cTBGV0hfa0p4WlA1ZUVFZy0yR2NsWUZpdEFfUUhJM3EzVl8xS2lGWTY2MDg1QXdRdE95aVZmRFY0R0htVVBnV3VKZUFoRFBQNUpRNHdtZXJCVmF4TXF4RXdjZUgtVm9GYXFNQnh5OFZ5SjdfcFJDdlR4dFMzMHJ3YnpnUVpkYXlIRDJUNjg?oc=5",
@@ -78,56 +69,11 @@
       "impact": "medium"
     },
     {
-      "title": "Current price of oil as of December 7, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MOFZxVWxOeXdOSlQ3TTVHdWs2aU1ORGhoa1dQaE5yb0g4Y3BobGxZLWFYV0FhMzh3WHdBd2RGX2JvOUJWOG5lRDJfMjBQazZyQU80RWZLbjIyVzB2aWxJOFZ3?oc=5",
-      "description": "Current price of oil as of December 7, 2026 Fortune",
-      "publishedAt": "Mon, 07 Dec 2026 13:30:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
-      "description": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 Bloomberg.com",
-      "publishedAt": "Sat, 05 Dec 2026 08:22:43 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices rise as Middle East supply concerns offset demand fears - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-      "description": "Oil prices rise as Middle East supply concerns offset demand fears Reuters",
-      "publishedAt": "Tue, 08 Dec 2026 01:57:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWFXV2FxSTJUV29STnJYMGxDcFBJUl9ETVBoZHJBUGs3dExHZ0FYWk5WblRPZnl2ME9FWmFoMS1HMVFrbWIwMUgybWllUnZNMENxQ2FhOU1FVDQ3ZmpyLXpoeTdVSlNjRXMtNnJBVVluWWNoRjRfTDY2V3VnNUpuUG9BNW5NVXNIMkV3VXBQcTluTWd3bXBFWHBKek40YndWQ1FHa0RjbkIwb0RqcEN0Qk9FZ1Zxd3dTZjNqZXhNZw?oc=5",
-      "description": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears WSJ",
-      "publishedAt": "Thu, 03 Dec 2026 13:15:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "US Gasoline, Distillate Inventories See Huge Gains - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmo1QzZWcFdYSFc4a3hFb0UwMU96bmpZRTNKaC1oRG1YZENrODR0U0RydjdQc0JfMGg4MW42eGM4Z1lQbVg1SGhyRDRrM29fTzVYQ19WUkhVNEZfdVQwaWQ3MHZHRDVmcnIwMVBvRk1uNEVLOFVlOV9sRkhDYzRhM0lHY1FpamxpWThoT183UXlaTHlSSXItTXZHM2Jtek1GQ2JWOHg2bVbSAa4BQVVfeXFMT28xeDk4dTVVQjE3QlF2MXFrbC0tdDh4bEY5TjE4STlvVkJoRlRBYUdZY0hyZF84YmcyNmptaG5TODcyVTZ0REp2QWllMEVoNzJLcjJVNHF3ampnWWhlMXR2cFBiMWRpRkJ6N0ZiZ0lVUHNpMHRfZVVIX3JiRDV3ZUFYUWNTSW1NaEEtazJReEFIS0ZhbDBjNFBQUzZsRkNUaU9BNUZlcnBwZFFaYzZB?oc=5",
-      "description": "US Gasoline, Distillate Inventories See Huge Gains Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Wed, 09 Dec 2026 00:12:26 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Current price of oil as of December 4, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4aHg3RkFhVWRzQ0JBWHByeDhILWFyLW9hc2c5RzNfNTliRGVTbXIya0xISTJhdDVPemhDNlpBUk1NNWRaZFZRd3lSRFJuNjhxVElIcWlKOGdZT3dkeVJwakdR?oc=5",
-      "description": "Current price of oil as of December 4, 2026 Fortune",
-      "publishedAt": "Fri, 04 Dec 2026 11:15:00 GMT",
+      "title": "Oil Prices Hold Steady as Middle East Supply Threats Offset Larger-Than-Expected U.S. Inventory Builds - EnergyNow",
+      "source": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVNlOHd5dlMySnNhNVZXMVA0dHlVZnlKUWs0SnptV2tQcFpYZXM0cF92Y0lWOGsxclM4V1puNUFmNzdvcm1pZ3MxWVpZMEtidXZZdEFNRklOWTYwR1BYWC1GU3A0TUpCaERTWDVGYnR4NG1yRmx3Y1VHTDU2UFE5VVg5emwxcGdFNThhS1ZORDNwSHFBU1lGaERESms3WEE3ZkN4dWZ3amxOTkJpUTlTOGNVeGZiOUM5RjdkSXhFWHRoLXNQMFVwTXQxMA?oc=5",
+      "description": "Oil Prices Hold Steady as Middle East Supply Threats Offset Larger-Than-Expected U.S. Inventory Builds EnergyNow",
+      "publishedAt": "Wed, 09 Dec 2026 11:29:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -141,11 +87,65 @@
       "impact": "medium"
     },
     {
-      "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTm1pX1QzNkY2b21Pd3B1aTBuOU12UURaVDNneTJLZkZ1dDQ5ZDNLcWpVR0VnelBRYVZ2T2xsZnVYWWRXck1FbFE0VDcyODFHUm9iS3k1cmNoSlcwVzg5WlFZZ3ZjNWlHcUdMd0VLRWhyZkZlYXl2RHBhUC01S0JPQzF0UnJQUG9vQm5pRjktanZ4bFk2TTFUY0dqREhxQXNKMnV4N0I4SUpuZFNvX185YWgyNFBCOHBsZUtV0gHAAUFVX3lxTE5obm4waGNyMFE4LXR6MF8tazd2a3BUNkRHODFKaWlWVzFBVERrdDBsZnFFMEppRldEYUw4b2U0R3RfNjlkejZoSFcwYk1oLUc2YUN2R1YyY2dpWl9fZGpJVllHMk8wdmV1YVRTem9Hbi1lOXU4QURBNkpxTFcyeXh5WmRrMG9KTThjU3R1S3BJQmNNMEJSdEJrS2t4U0VSTUN0Szc2V0U3XzFpd2daa1VXTE5DY2pZRmNuQy1JN1VrTg?oc=5",
-      "description": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Thu, 03 Dec 2026 05:50:00 GMT",
+      "title": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations? - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaE9jcXljbGstMHAwcGZfVlJHN3M2UXZOZDNvNk1OWkdEWV9CbnJmYWROaFZlSDJSRG9XMmdiWUhPNDczMDRfREw5NHk0UGJWbXpIdzVoeWlYbVZlVkRtWGJfS2gyS09ZZm5oNlpLSHpJT3g1OUNjSmpBMUN5WTFNNQ?oc=5",
+      "description": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations? Yahoo! Finance Canada",
+      "publishedAt": "Thu, 10 Dec 2026 13:40:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of December 7, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MOFZxVWxOeXdOSlQ3TTVHdWs2aU1ORGhoa1dQaE5yb0g4Y3BobGxZLWFYV0FhMzh3WHdBd2RGX2JvOUJWOG5lRDJfMjBQazZyQU80RWZLbjIyVzB2aWxJOFZ3?oc=5",
+      "description": "Current price of oil as of December 7, 2026 Fortune",
+      "publishedAt": "Mon, 07 Dec 2026 13:30:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil prices rise as Middle East supply concerns offset demand fears - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+      "description": "Oil prices rise as Middle East supply concerns offset demand fears Reuters",
+      "publishedAt": "Tue, 08 Dec 2026 21:58:59 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
+      "description": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 Bloomberg",
+      "publishedAt": "Sat, 05 Dec 2026 08:22:43 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Quebec cuts gasoline prices by seven cents ahead of the holidays, despite criticism - CityNews Montreal",
+      "source": "CityNews Montreal",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FV2tGdHNxLU9ndE5Yd1NCRGpIcFdwZ2NUZTdpR05yYkNYOUM5azM5UmFwZ3BDR08yYUo2bnFIeTJoN01RSTBsc3Y2RXhEckdBdXlZRldQcHk3WkoyOC1xYTRJTGFQaWdCdzVUM3B3?oc=5",
+      "description": "Quebec cuts gasoline prices by seven cents ahead of the holidays, despite criticism CityNews Montreal",
+      "publishedAt": "Tue, 08 Dec 2026 01:28:49 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFpPNFdZSDRHR1pZb0M2cFZmNTVmZXVQUnlobXZxUWV1Z2tvSFZHOTVzVHNmXzdvRGExanpMOEtTTFYtZDJOR0dkSkVDQXVoOE5GZE9QdzNLSGdUeXRkeHNJUGkzSzBTdEF5WGtENWRZZlFBemVuZ19sTVBhdldWbTZwSHRCdnoxSUp0dTFjcHUxamxWczFvUzZFZEliTlJJcjl3Q1Qyaw?oc=5",
+      "description": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook WSJ",
+      "publishedAt": "Fri, 04 Dec 2026 20:35:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil Prices Edge Lower as Rising U.S. Crude Inventories, Stronger Dollar and Global Supply Concerns Weigh on Markets - EnergyNow",
+      "source": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON1I1cTNGR3lvcTFlZkJBLXcyZEZuMWRZVENoOVBjQlNkdDBxMVo1ZUJQZDd4SEpGQVRSaG5OLXQyUFVKbG5tb3lob3RwRWNXQUZfa2VIcm9FUnRQVGsweEtZYl9vNUVCenVhSnlTRGlfYUl2MTdWMTRFVUZKbDI0bndiODM2Qk1IOFduSEZLdVYtUm11Y2RVOFUyVU5RYy1xdUhOdjFhbEJRZldwQjd2b1BsbDdYM2VBTmg5QnNveEZaejVEclZhRGJQQmo0elJmX1JyY195WE80Nms?oc=5",
+      "description": "Oil Prices Edge Lower as Rising U.S. Crude Inventories, Stronger Dollar and Global Supply Concerns Weigh on Markets EnergyNow",
+      "publishedAt": "Thu, 10 Dec 2026 11:30:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
