@@ -1,153 +1,71 @@
 {
-  "generatedAt": "2026-12-11 20:22 UTC",
+  "generatedAt": "2026-12-12 19:11 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
-    "regular": 149.9,
-    "premium": 167.9,
-    "diesel": 160.4
+    "regular": 144.9,
+    "premium": 162.9,
+    "diesel": 155.4
   },
   "history": {
     "labels": [
-      "Dec 11"
+      "Dec 12"
     ],
     "regular": [
-      149.9
+      144.9
     ],
     "premium": [
-      167.9
+      162.9
     ],
     "diesel": [
-      160.4
+      155.4
     ]
   },
   "prediction": {
     "labels": [
-      "Dec 12",
       "Dec 13",
       "Dec 14",
       "Dec 15",
       "Dec 16",
       "Dec 17",
-      "Dec 18"
+      "Dec 18",
+      "Dec 19"
     ],
     "regular": [
-      149.9,
-      149.9,
-      149.9,
-      149.9,
-      149.9,
-      149.9,
-      149.9
+      144.9,
+      144.9,
+      144.9,
+      144.9,
+      144.9,
+      144.9,
+      144.9
     ],
     "premium": [
-      167.9,
-      167.9,
-      167.9,
-      167.9,
-      167.9,
-      167.9,
-      167.9
+      162.9,
+      162.9,
+      162.9,
+      162.9,
+      162.9,
+      162.9,
+      162.9
     ],
     "diesel": [
-      160.4,
-      160.4,
-      160.4,
-      160.4,
-      160.4,
-      160.4,
-      160.4
+      155.4,
+      155.4,
+      155.4,
+      155.4,
+      155.4,
+      155.4,
+      155.4
     ]
   },
   "news": [
     {
-      "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFpPNFdZSDRHR1pZb0M2cFZmNTVmZXVQUnlobXZxUWV1Z2tvSFZHOTVzVHNmXzdvRGExanpMOEtTTFYtZDJOR0dkSkVDQXVoOE5GZE9QdzNLSGdUeXRkeHNJUGkzSzBTdEF5WGtENWRZZlFBemVuZ19sTVBhdldWbTZwSHRCdnoxSUp0dTFjcHUxamxWczFvUzZFZEliTlJJcjl3Q1Qyaw?oc=5",
-      "description": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook WSJ",
-      "publishedAt": "Fri, 04 Dec 2026 20:35:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9Ycmw2RnhObVAwSGlsMGh5T2hBaHdEQ1BXOXpfZTZsVWhuV0tTT1l0UjVOdmxqUl9PUHR5MmVHeUY0dW93YUtrNl9wOG9DUV9ReEx1dXBfVkZrclRaMTZ0Z3dlN2F3ZDRvYzBleUZrbU0tVldnOUlHaUVhZVlnSE9Tb3pCYnBBTUpCUHlreVhMSGJDNGxmNFFXR1BrTEZHZzVhRlFjdVgtN01xWHJIaTc4dVNvNzFiZC1FUHZ3?oc=5",
-      "description": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound Investor's Business Daily",
-      "publishedAt": "Fri, 11 Dec 2026 15:42:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktrQ3lFMUJqczF6MVdBNmNvOG42WnFWR2NfV1RCWWdYRzlWSjN6dXVQaHR4QzdBTFotaEZaNzh4ZDlHWlgwdGVfVjNqeFp4YXZMemI4MGNrRnJPMkEwR01BZ2dPZmozLTBJY3hqVjQ4b09XMlhBYjZJTXh1eVNqZlRvaUVxaUYyNjFVY1dMckRUOWlWVHYzdXlIakk3c0Q3WUloYVh5QWxWbWx4R3Q0ajB5Q1d0OHpjZmdMbNIBwgFBVV95cUxOTlJ0TS1nWXZHOUJndFpMdk5UeURtRnN4eFRjZElwVEhzZENLbVBaWWVzdW04THpZTHFxVjltbFY0VzM1Vl82dzF3UVZIZFdpZS1KNUd2QVBiQ1FTN0NuMW05blpLSkQtdGhINmVlTUxXcExtUXBnMzZXQzRYSmY3Y21jMnFEX2ZwQzU5UktfcGRJajZxOWd0UllDX3hMbHp5M3lsSVY5dGVydmpsc2ZNOGhNUHBLcmQyNkV1ZkE3d1p4UQ?oc=5",
-      "description": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Fri, 11 Dec 2026 06:15:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63 - EnergyNow.com",
-      "source": "EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ01BWE9VNTZ6c2tMdmpiX0hKWlpEcHlTZldMQ2tFRHdzTmQtOW1lRHc5Mk9CZkNfUlpqOHVjSXdzUjFYdE4wbnlCR3JkbExzakJ6TVExUEV5UTZpb1JheWJfNVhyOV9OOUFTTmVwc0N0QS0tTmZ6a0RVdGtQT1hyT0U5NVBPVVFjYmswUFZXZ1Nfck1zWVB6MnlOUVpYbXRyTnN1X0NoWmdVanh1bF81Zy1aWEhEcmQtOUZxdmI5VlloUzlUOWZsS3RfT1pwTFplaUExUGtBa010VGo3UG1kRmQ4RTEzUndMTXc?oc=5",
-      "description": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63 EnergyNow.com",
-      "publishedAt": "Fri, 04 Dec 2026 22:32:39 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-      "description": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war The Guardian",
-      "publishedAt": "Fri, 11 Dec 2026 17:42:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Market Report - December 2026 - IEA - International Energy Agency",
-      "source": "IEA - International Energy Agency",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
-      "description": "Oil Market Report - December 2026 IEA - International Energy Agency",
-      "publishedAt": "Fri, 11 Dec 2026 09:00:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
-      "description": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation CNBC",
-      "publishedAt": "Fri, 11 Dec 2026 04:22:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
-      "description": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation Yahoo Finance",
-      "publishedAt": "Fri, 11 Dec 2026 15:36:06 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Current price of oil as of December 11, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zbmNDa2NEZl91bGJockN4Ykg5SWYtSml2S0dKbElHV1NSdms1bUFhSjlmM3VaOFNZNC1FWjdVaVlzaFlHcmJFT0ZFdVMwUkptdU9QbzNiMDdhSFVqQzRtX1dn?oc=5",
-      "description": "Current price of oil as of December 11, 2026 Fortune",
-      "publishedAt": "Fri, 11 Dec 2026 13:15:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices hold near two-week low as economic worries weigh - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3FNNHR5Y3Q0TkZwaEdzSktncHZFQzZ2UHdqSG85Z2FVMHBqS3NNSjJwZWJDc3lCSVl0T3NtaGRjOEhkRy1nc0xmU3NBYzdlenRRVWNWMldCU2tCalN3UmFHNXROQndxRzRaTzA1ZU9FNjJPNE9ZYU9XYzNLamItTHZJSFhUTzBNSk1ZZ1ZYVHNoWEtEMjZQbXBWN3RaVXItaUhJVDY0b1JwTHVnQTZnOUZlaTNYMVU?oc=5",
-      "description": "Oil prices hold near two-week low as economic worries weigh The Globe and Mail",
-      "publishedAt": "Tue, 08 Dec 2026 11:39:18 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
+      "title": "No live headlines available right now",
+      "source": "System fallback",
+      "link": "https://news.google.com/",
+      "publishedAt": "",
+      "summary": "The dashboard will refresh automatically on the next scheduled run.",
+      "impact": "low"
     }
   ]
 }
