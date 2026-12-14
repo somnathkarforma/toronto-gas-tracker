@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 18:43 UTC",
+  "generatedAt": "2026-12-14 20:17 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
     "regular": 144.9,
@@ -8,7 +8,7 @@
   },
   "history": {
     "labels": [
-      "Dec 13"
+      "Dec 14"
     ],
     "regular": [
       144.9
@@ -22,13 +22,13 @@
   },
   "prediction": {
     "labels": [
-      "Dec 14",
       "Dec 15",
       "Dec 16",
       "Dec 17",
       "Dec 18",
       "Dec 19",
-      "Dec 20"
+      "Dec 20",
+      "Dec 21"
     ],
     "regular": [
       144.9,
@@ -60,38 +60,20 @@
   },
   "news": [
     {
-      "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9Ycmw2RnhObVAwSGlsMGh5T2hBaHdEQ1BXOXpfZTZsVWhuV0tTT1l0UjVOdmxqUl9PUHR5MmVHeUY0dW93YUtrNl9wOG9DUV9ReEx1dXBfVkZrclRaMTZ0Z3dlN2F3ZDRvYzBleUZrbU0tVldnOUlHaUVhZVlnSE9Tb3pCYnBBTUpCUHlreVhMSGJDNGxmNFFXR1BrTEZHZzVhRlFjdVgtN01xWHJIaTc4dVNvNzFiZC1FUHZ3?oc=5",
-      "description": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound Investor's Business Daily",
-      "publishedAt": "Fri, 11 Dec 2026 15:42:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Crude Oil Prices Expected to Ease in 2027 - WSJ",
+      "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook - WSJ",
       "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWtzUWdMdG11aF92SGNjT0FTUlVjQWlNTXlHV1J1VlFlaUU5NERkbjdESkI2Y1o5MUd3cm04WGMwQ1lFaGEzR2F0NkF0NmtMQThVcnd2RVdLeGlYVHI4STRhS1hkemQ4VkZFeVM2OGdiWTdMSnJwbXJ3VWl0VlROWDc5M1pzR3p1eGVkcWV5Q1JfVnlfMnVfX3pjRTBxT3R3N1RXOTd1Q210V3hsTmRZVFdNeXFBckRLVEV2bXB5bmR2c2F1SUxSUXdn?oc=5",
-      "description": "Crude Oil Prices Expected to Ease in 2027 WSJ",
-      "publishedAt": "Thu, 10 Dec 2026 02:04:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW5wVldEVXdGUDlJOTVxQl9vdWl4ZXVwdVR6ZFpTc2duTHRKU0M5QkJNQmdVRnNzZW9KY3lRaG1lQnlXNFp3emlIbXU3aTh3YlFrenZ3WHU4NVFZUU5nR2xRXzNnVXdQX2gzT1owSjBaZThhT3NjOTB3T3l1dzdLRWQ0VnhSZTUwMG56SjI0OUtuNjg5QS16bWN4NFBaMlBrYWUtZVBNRHdBQjNqRXFCV3NVR005b1NseVpxRHFHNGJUd3l6ckE?oc=5",
+      "description": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook WSJ",
+      "publishedAt": "Tue, 08 Dec 2026 14:12:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
     {
-      "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery - Crude Oil Prices Today | OilPrice.com",
+      "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktrQ3lFMUJqczF6MVdBNmNvOG42WnFWR2NfV1RCWWdYRzlWSjN6dXVQaHR4QzdBTFotaEZaNzh4ZDlHWlgwdGVfVjNqeFp4YXZMemI4MGNrRnJPMkEwR01BZ2dPZmozLTBJY3hqVjQ4b09XMlhBYjZJTXh1eVNqZlRvaUVxaUYyNjFVY1dMckRUOWlWVHYzdXlIakk3c0Q3WUloYVh5QWxWbWx4R3Q0ajB5Q1d0OHpjZmdMbNIBwgFBVV95cUxOTlJ0TS1nWXZHOUJndFpMdk5UeURtRnN4eFRjZElwVEhzZENLbVBaWWVzdW04THpZTHFxVjltbFY0VzM1Vl82dzF3UVZIZFdpZS1KNUd2QVBiQ1FTN0NuMW05blpLSkQtdGhINmVlTUxXcExtUXBnMzZXQzRYSmY3Y21jMnFEX2ZwQzU5UktfcGRJajZxOWd0UllDX3hMbHp5M3lsSVY5dGVydmpsc2ZNOGhNUHBLcmQyNkV1ZkE3d1p4UQ?oc=5",
-      "description": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Fri, 11 Dec 2026 06:15:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Current price of oil as of December 11, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zbmNDa2NEZl91bGJockN4Ykg5SWYtSml2S0dKbElHV1NSdms1bUFhSjlmM3VaOFNZNC1FWjdVaVlzaFlHcmJFT0ZFdVMwUkptdU9QbzNiMDdhSFVqQzRtX1dn?oc=5",
-      "description": "Current price of oil as of December 11, 2026 Fortune",
-      "publishedAt": "Fri, 11 Dec 2026 13:15:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWJfTHRKdHVMY0FpcndjODVFRE5fWmNXWEhRdHBQUFh3WVFnYTRPV2h5LTJOTE9LcXZhYVRRdUNoZ085QXF0SlRoZjltcmRvUzk1bjg2d1pqN3dndGttU2ZURW16QWpvanBNTDE0TThnRWxSRHA0NUx4Rk52OHpvRExVbFpPMm8zYnA3RFpCNlRDRmF3WndmeUxfM2tfVmNMSFRUcW9BNTBkanlMbHpvQzFGWnhCbFZjUTVDWdIBwgFBVV95cUxQZWpzTlY5OW5XYjZWcFBER1UzcnNrZkpyLTRJUUt2UVF0VVpCOTVpWHZMYUFfMTBkUjItQkp5WXdKd2tkZi1COHQ1YTVSZnludHpNZDdrNl9ROFFZelNzV1gwT3hOVzZZX2N5cVJidmlKaWR4Qjh4RGhSbGpqeF9OU05zX0JZb3Z4UDZ3QksxRm5fZndqaEg2QTc4Q2JLVVNvYlFjYVIwTE5tbTUxM1VTb0NzYWNSMkZLSWlxcjd2ZldlUQ?oc=5",
+      "description": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Wed, 09 Dec 2026 09:45:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -105,11 +87,11 @@
       "impact": "medium"
     },
     {
-      "title": "Oil Prices Plunge as Potential Middle East De-Escalation Eases Global Supply Fears - EnergyNow",
-      "source": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONW1vd3pEYTNOWGlNN3hJejFCNjMwbHlZYURyRVNJa0Y5X1pLWkM2dkgzTnZFZnZTYWU2cU1kQ2o4TTE4RWVTRzNHMlhndFh5bEZYMkRXUHRPWnB4U0t5cDR1WThYMzNRTFdsWFpmeER1Um1kQjJ4czM2T1JDSUN6TzRSbExVN2RqdklpQnFkbHRuZGNrZzRMT2tEVl9aYTJWZEc0a2doTFc4Q2RHR1ZZdURR?oc=5",
-      "description": "Oil Prices Plunge as Potential Middle East De-Escalation Eases Global Supply Fears EnergyNow",
-      "publishedAt": "Fri, 11 Dec 2026 11:27:00 GMT",
+      "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound - Investor's Business Daily",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9Ycmw2RnhObVAwSGlsMGh5T2hBaHdEQ1BXOXpfZTZsVWhuV0tTT1l0UjVOdmxqUl9PUHR5MmVHeUY0dW93YUtrNl9wOG9DUV9ReEx1dXBfVkZrclRaMTZ0Z3dlN2F3ZDRvYzBleUZrbU0tVldnOUlHaUVhZVlnSE9Tb3pCYnBBTUpCUHlreVhMSGJDNGxmNFFXR1BrTEZHZzVhRlFjdVgtN01xWHJIaTc4dVNvNzFiZC1FUHZ3?oc=5",
+      "description": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound Investor's Business Daily",
+      "publishedAt": "Fri, 11 Dec 2026 15:42:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -119,6 +101,15 @@
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU3Vzd0JQMXdONVNnd2Q2RkM2TkhjX3M3d3pYVy1iaExFVVllYy1QR0ExOUgwZkJvUDVJZEFwSjBLeVI3a2hCN0FkOHJMM1hpYTZQOXBjZkwzTzdvcFJxZkFld1A4cU9Udm1Ld25sYVZhWjZXeDJKSkU5bWpybzBJaHFPaUloN3RWYmdsMVFVUU9zTGRRMmEyYWM1eU9WSWdhczM5bGsyTmRuY2luck5BNVctd1pDREhEYTRKYjZkY0dadEc3QWNjSzRxWnY3LVBoRUZtd1dLSktaWGlsT0xjeTF4eVVhT1hwVHl4RmthZ1FPZkdUeTAtUFNBMWlQdGd3UlHSAYcCQVVfeXFMUEpNOXNQYk44MDlfeUdYOVk5dmo2OGs4aHFra01Fb0FuUkZBanBmT2lLVHdTaDEycjJrNlZIakNCc0VUdHdBN01ZQlZLbUNCX1hrem82TGtfT3Y0ZnQwYm1JcTFJVmo4czBYOUU4Nll1eE40TEJ0R2hXMlV6OFFQdG85ajc4ZFZtTjlGbUFoYU85VUJFOGotYXBoMnVvR2VRRGh4bHNYdUdPckx5WDc1QkhqbmpveU56SWQwQkRxRGNoMWxrUHdZbTdycl96QnJpLVQ1UXlwVlJwUDZXNy1WY1RHeEhtNk9JSEdEa0lQZnItNXdFdExEU0ZreGR6aGVFd1lTT01mS0k?oc=5",
       "description": "BOE Report Daily Wrap – Oil prices tumble more than 6%, B.C. unveils new royalty framework and Greenfire shareholder challenges Strathcona deal BOE Report",
       "publishedAt": "Sat, 12 Dec 2026 13:23:31 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of December 11, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zbmNDa2NEZl91bGJockN4Ykg5SWYtSml2S0dKbElHV1NSdms1bUFhSjlmM3VaOFNZNC1FWjdVaVlzaFlHcmJFT0ZFdVMwUkptdU9QbzNiMDdhSFVqQzRtX1dn?oc=5",
+      "description": "Current price of oil as of December 11, 2026 Fortune",
+      "publishedAt": "Fri, 11 Dec 2026 13:15:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -146,6 +137,15 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
       "description": "Oil price falls to lowest since August on US-Iran war peace hopes BBC",
       "publishedAt": "Fri, 11 Dec 2026 13:53:36 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Varcoe: 25% oil price drop in six weeks doesn’t dampen industry outlook for 2027 - Calgary Herald",
+      "source": "Calgary Herald",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkVGV0NjZ2lrdWJfbDRNaGVQUTlUVVI4ZlpScm56a0dWRFRVek1RUGNiY0o5cW1YUkdmeUtzbmRmMGFEaVlWa1pNWThUNjg2MkozTjc1a3NTOGpINUVjUnpJTjNBZ05IV0FZRTFXRHpMRkE0X1dUSHQ0Z1VYYzhOR05meG1BMFY4c1NIWnlwQXZtLXBvR0pCZWo3M2RKSm1JOXJwbko0M3FHc2dWYjd3NFRHNA?oc=5",
+      "description": "Varcoe: 25% oil price drop in six weeks doesn’t dampen industry outlook for 2027 Calgary Herald",
+      "publishedAt": "Fri, 11 Dec 2026 23:14:01 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
