@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-15 23:58 UTC",
+  "generatedAt": "2026-12-16 14:59 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
-    "regular": 144.9,
-    "premium": 162.9,
-    "diesel": 155.4
+    "regular": 143.9,
+    "premium": 161.9,
+    "diesel": 154.4
   },
   "history": {
     "labels": [
-      "Dec 15"
+      "Dec 16"
     ],
     "regular": [
-      144.9
+      143.9
     ],
     "premium": [
-      162.9
+      161.9
     ],
     "diesel": [
-      155.4
+      154.4
     ]
   },
   "prediction": {
     "labels": [
-      "Dec 16",
       "Dec 17",
       "Dec 18",
       "Dec 19",
       "Dec 20",
       "Dec 21",
-      "Dec 22"
+      "Dec 22",
+      "Dec 23"
     ],
     "regular": [
-      144.9,
-      144.9,
-      144.9,
-      144.9,
-      144.9,
-      144.9,
-      144.9
+      143.9,
+      143.9,
+      143.9,
+      143.9,
+      143.9,
+      143.9,
+      143.9
     ],
     "premium": [
-      162.9,
-      162.9,
-      162.9,
-      162.9,
-      162.9,
-      162.9,
-      162.9
+      161.9,
+      161.9,
+      161.9,
+      161.9,
+      161.9,
+      161.9,
+      161.9
     ],
     "diesel": [
-      155.4,
-      155.4,
-      155.4,
-      155.4,
-      155.4,
-      155.4,
-      155.4
+      154.4,
+      154.4,
+      154.4,
+      154.4,
+      154.4,
+      154.4,
+      154.4
     ]
   },
   "news": [
@@ -78,29 +78,29 @@
       "impact": "medium"
     },
     {
-      "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
+      "title": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWJfTHRKdHVMY0FpcndjODVFRE5fWmNXWEhRdHBQUFh3WVFnYTRPV2h5LTJOTE9LcXZhYVRRdUNoZ085QXF0SlRoZjltcmRvUzk1bjg2d1pqN3dndGttU2ZURW16QWpvanBNTDE0TThnRWxSRHA0NUx4Rk52OHpvRExVbFpPMm8zYnA3RFpCNlRDRmF3WndmeUxfM2tfVmNMSFRUcW9BNTBkanlMbHpvQzFGWnhCbFZjUTVDWdIBwgFBVV95cUxQZWpzTlY5OW5XYjZWcFBER1UzcnNrZkpyLTRJUUt2UVF0VVpCOTVpWHZMYUFfMTBkUjItQkp5WXdKd2tkZi1COHQ1YTVSZnludHpNZDdrNl9ROFFZelNzV1gwT3hOVzZZX2N5cVJidmlKaWR4Qjh4RGhSbGpqeF9OU05zX0JZb3Z4UDZ3QksxRm5fZndqaEg2QTc4Q2JLVVNvYlFjYVIwTE5tbTUxM1VTb0NzYWNSMkZLSWlxcjd2ZldlUQ?oc=5",
-      "description": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Wed, 09 Dec 2026 09:45:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3VlT2NIMmFKVDFCYTh0bWU5NGFRc2p1LTk2eWNhVFBjdHlGYnNkTnIweGMzdS1WR3k3YWtDMEZ5eXItNDVzUDd1MWRkaFJlSk5zZVF0N3VlenBaQTdadGZhSUp2a1VnQzBxNFZBMEtlS09mX3MwZUZZbWItbHpqUmR4bWxBRUotMC1jb1k2RTh3c1F3akZyZTA5U1p1b1JxNnlEV0RrVHh1bHpQbm4ydmFBeFlzT29a0gG-AUFVX3lxTE1hcWtQN0xlM2VibEs1UF80SHVBMjQwVGtJZTdRRDRXbkdFMU1lR1M3ZVY4YS1HUW1JWUJnd1EyaHAxR05iVUVXX0diQTNGSnRGVW9EUXNxRlpCWHgzUkRCNUt5ZXJfaG1XbnJVY2pxLWJnYWlNMThBendNblhDVEhOYkFDS2lFZDFBV2VJWndnVzVrdEJIVmRuRTJTZVdaVjVWaXpSUGRjOTFsVDB5Rm91d2dQQm1lNWFHcTJSOXc?oc=5",
+      "description": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Thu, 10 Dec 2026 05:40:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
     {
-      "title": "BOE Report Daily Wrap – Oil prices tumble more than 6%, B.C. unveils new royalty framework and Greenfire shareholder challenges Strathcona deal - BOE Report",
+      "title": "Oil prices rise almost 3% on Middle East tanker attacks - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "description": "Oil prices rise almost 3% on Middle East tanker attacks Reuters",
+      "publishedAt": "Wed, 16 Dec 2026 13:45:35 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil prices will peak in 2027 – and then crash - BOE Report",
       "source": "BOE Report",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU3Vzd0JQMXdONVNnd2Q2RkM2TkhjX3M3d3pYVy1iaExFVVllYy1QR0ExOUgwZkJvUDVJZEFwSjBLeVI3a2hCN0FkOHJMM1hpYTZQOXBjZkwzTzdvcFJxZkFld1A4cU9Udm1Ld25sYVZhWjZXeDJKSkU5bWpybzBJaHFPaUloN3RWYmdsMVFVUU9zTGRRMmEyYWM1eU9WSWdhczM5bGsyTmRuY2luck5BNVctd1pDREhEYTRKYjZkY0dadEc3QWNjSzRxWnY3LVBoRUZtd1dLSktaWGlsT0xjeTF4eVVhT1hwVHl4RmthZ1FPZkdUeTAtUFNBMWlQdGd3UlHSAYcCQVVfeXFMUEpNOXNQYk44MDlfeUdYOVk5dmo2OGs4aHFra01Fb0FuUkZBanBmT2lLVHdTaDEycjJrNlZIakNCc0VUdHdBN01ZQlZLbUNCX1hrem82TGtfT3Y0ZnQwYm1JcTFJVmo4czBYOUU4Nll1eE40TEJ0R2hXMlV6OFFQdG85ajc4ZFZtTjlGbUFoYU85VUJFOGotYXBoMnVvR2VRRGh4bHNYdUdPckx5WDc1QkhqbmpveU56SWQwQkRxRGNoMWxrUHdZbTdycl96QnJpLVQ1UXlwVlJwUDZXNy1WY1RHeEhtNk9JSEdEa0lQZnItNXdFdExEU0ZreGR6aGVFd1lTT01mS0k?oc=5",
-      "description": "BOE Report Daily Wrap – Oil prices tumble more than 6%, B.C. unveils new royalty framework and Greenfire shareholder challenges Strathcona deal BOE Report",
-      "publishedAt": "Sat, 12 Dec 2026 13:23:31 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Rebound From Four-Month Lows as Renewed Middle East Attacks Raise Global Supply Concerns - EnergyNow",
-      "source": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUpIc1gtdVphVW9nQXZ0VjlKZ05xSjJxZUtELW5iQXJpbkZ3clZabW53Sl9IQVJtaGVkbFBIa2tnVzN0TXFnSEFTRVNzNzN1bi1KZ29OYXQ1dm1vbVRKR21od2V5ajJFVTI3NWxUc3N2UFl1TGxmd2VhM0NJTHloNFRDajJPTzNOcHZFR3RWMkVleF8xUVZLbFlGVEQ0QzkwVDBLZTRINzZic2E0eFY0cWVEXzhTOC1KR0doTThuVm1vOHk3UjhQUg?oc=5",
-      "description": "Oil Prices Rebound From Four-Month Lows as Renewed Middle East Attacks Raise Global Supply Concerns EnergyNow",
-      "publishedAt": "Mon, 14 Dec 2026 11:29:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1NBdkYtZy12QmR2c0tKS1NNUXJ0alBfY3QweWp3d0FoM2o2a1lTbFg1NzdDRkhzVWdXb1dnVGRBOENrcExOSm1TVXN5VWd0YzU2dXAzaW5XX1VQUjlXS1EtdEY5dE1mdEpTVEZvZnQwMjhhR19PQUtmaXRsNHdyT24tb9IBiAFBVV95cUxNVlIyWlMtTXRrQVkwSnFvR2xKZmZiUXVJQWpzVzVPNC1qS1RhZjlLb2ZQWENuQXNoLUFmM0plaFJsTy1POXN1VWZ3MUZDVVI3Z2dBNWFpT1kzMkFHcWRBUVdfd1VDNGNiWWxfY3hkYUp4Uml0OWF4UVRqbnR2blY0YTJ2elNUVkN1?oc=5",
+      "description": "Oil prices will peak in 2027 – and then crash BOE Report",
+      "publishedAt": "Tue, 15 Dec 2026 07:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -114,15 +114,6 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-      "description": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war The Guardian",
-      "publishedAt": "Fri, 11 Dec 2026 17:42:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
       "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound - Investor's Business Daily",
       "source": "Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9Ycmw2RnhObVAwSGlsMGh5T2hBaHdEQ1BXOXpfZTZsVWhuV0tTT1l0UjVOdmxqUl9PUHR5MmVHeUY0dW93YUtrNl9wOG9DUV9ReEx1dXBfVkZrclRaMTZ0Z3dlN2F3ZDRvYzBleUZrbU0tVldnOUlHaUVhZVlnSE9Tb3pCYnBBTUpCUHlreVhMSGJDNGxmNFFXR1BrTEZHZzVhRlFjdVgtN01xWHJIaTc4dVNvNzFiZC1FUHZ3?oc=5",
@@ -132,20 +123,29 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "description": "Oil prices fall to four-month low as demand worries outweigh shipping threats Reuters",
-      "publishedAt": "Tue, 15 Dec 2026 20:27:43 GMT",
+      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
+      "description": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war The Guardian",
+      "publishedAt": "Fri, 11 Dec 2026 17:42:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
     {
-      "title": "Oil prices rebound from 4-month lows on renewed attacks in the Middle East region - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUp4MHRLNVBFdmZNTzRHNTEtNmNhbk5nMHRBMlJZZ0NvTVk2SUU1QjBxdEJacUtwMlRJSVg4YW9NYm0xQ2o1bGd1Qk14REdDR1FhMFVwMGVieG1qX0dqUFIwdzExamlSeDkybGxSUWozNHZVcVdTMEpMaWpFMzlPajRheGk1OEZ1ZWlMWm9ydUttLTduZV9RUXgyeWhhUUpEN2FrWA?oc=5",
-      "description": "Oil prices rebound from 4-month lows on renewed attacks in the Middle East region Yahoo Finance",
-      "publishedAt": "Mon, 14 Dec 2026 15:07:47 GMT",
+      "title": "Oil Market Report - December 2026 - IEA - International Energy Agency",
+      "source": "IEA - International Energy Agency",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
+      "description": "Oil Market Report - December 2026 IEA - International Energy Agency",
+      "publishedAt": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "U.S. Tightens the Noose on Iran's Oil Revenues - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnVNelE1OEhrQmV1ZGJfTFVsNGxhcWdJQUNJbHNNcExqNWhsWDhIN2x2azdqZDQ3TUttU1F2dHZ5eW5wXzJfQ3RoZDJScGIzLXpmaVBzZHJ1ZnFOMEpsc1l0bURHWWFGOTMzMUZ4QWhzcm9YajJTU1NmWXpBYUNRdFhEaE14dWF5UEhKbUlLYmJGVERzeElweNIBngFBVV95cUxNbGpZRkprQktsN2Z1NXFCQzZIYjdtWWtoaWV1MFhYMk5KNVh1RUdUTU95aGdSbmxjd1NIdWhVMk43dGlqWFpfR0d0ejVVVHNHMmY0UHpEV3dGdHVqQ1JIYmsxOVlFY3hOaHpPWFVZdFdjQzFMazAtaDlMeC1POUhrVmhrVlBTYmUzd2ZMYzRLNEpnUzlVZUJWbUZZMGJXUQ?oc=5",
+      "description": "U.S. Tightens the Noose on Iran's Oil Revenues Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Wed, 09 Dec 2026 15:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
