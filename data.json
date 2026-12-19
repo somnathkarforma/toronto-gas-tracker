@@ -1,97 +1,70 @@
 {
-  "generatedAt": "2026-12-18 10:14 UTC",
+  "generatedAt": "2026-12-19 09:48 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
-    "regular": 147.9,
-    "premium": 165.9,
-    "diesel": 158.4
+    "regular": 149.9,
+    "premium": 167.9,
+    "diesel": 160.4
   },
   "history": {
     "labels": [
-      "Dec 18"
+      "Dec 19"
     ],
     "regular": [
-      147.9
+      149.9
     ],
     "premium": [
-      165.9
+      167.9
     ],
     "diesel": [
-      158.4
+      160.4
     ]
   },
   "prediction": {
     "labels": [
-      "Dec 19",
       "Dec 20",
       "Dec 21",
       "Dec 22",
       "Dec 23",
       "Dec 24",
-      "Dec 25"
+      "Dec 25",
+      "Dec 26"
     ],
     "regular": [
-      147.9,
-      147.9,
-      147.9,
-      147.9,
-      147.9,
-      147.9,
-      147.9
+      149.9,
+      149.9,
+      149.9,
+      149.9,
+      149.9,
+      149.9,
+      149.9
     ],
     "premium": [
-      165.9,
-      165.9,
-      165.9,
-      165.9,
-      165.9,
-      165.9,
-      165.9
+      167.9,
+      167.9,
+      167.9,
+      167.9,
+      167.9,
+      167.9,
+      167.9
     ],
     "diesel": [
-      158.4,
-      158.4,
-      158.4,
-      158.4,
-      158.4,
-      158.4,
-      158.4
+      160.4,
+      160.4,
+      160.4,
+      160.4,
+      160.4,
+      160.4,
+      160.4
     ]
   },
   "news": [
     {
-      "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmt4WEtONFZDejJmcVRjS3N2dHpqU0FObVpldW1nRHZMUEFORElyMlZKY3BYZVhmM2p2Nm9FQURmcHRCRmZnT0NsaFdOVE9MN2NUVkZwQUtyNFBDYUxLOFd4MldqZEYzcnd3Ml9uME8wSWM2Rml4RXVrQkd0dGdwNkllSzVPWkRvM09IUnAzZWpkRmZkeXdDLW0yMzF4bmxCNDE0ZA?oc=5",
-      "description": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook WSJ",
-      "publishedAt": "Fri, 11 Dec 2026 18:50:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "U.S. Oil Drilling Inches Up Just as Prices Crash - Crude Oil Prices Today | OilPrice.com",
+      "title": "Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGVNM0lPeXg3T0RBM2ViX21UMHRtNUNqcHgzQzNnRmtwWXdZYS12YXp2RnY0eGg0amRtZ0VCQVhfSlFsSm1xWG50TE5WbnNncElIc2RmSEFXZy1lTWhFVkNpT2lQNkNUQlY3LTYzeld3YURHOTdTY0ZGU0JPd1A0RGJBeDFVOWNkT0lSVEVqcWxfQkNOWXBjWTlJUE1VWU5faHVjbNIBqgFBVV95cUxQTW5DRGVvNXIwMmw1anh6QWxlVEZfQVNjenFOek5rbDJVSFFnTzh1X2VkNXFMU2FCSVJfX29uYS1sdFJXNEtwdjhTUzJPWXZHYVFuRE1Tb2FOUXNZZ1dmZUFIT29zV1ZYNlRvRFZqZjFfcGpLTU42djVCRTUxelFyX1NKOVBJMW9BR3BrQ0Z0ZFdvRE5fN0NEOXpYZEVOZGhjLWFwdTVjVXRBQQ?oc=5",
-      "description": "U.S. Oil Drilling Inches Up Just as Prices Crash Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Fri, 11 Dec 2026 19:30:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-      "description": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war The Guardian",
-      "publishedAt": "Fri, 11 Dec 2026 17:42:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9Ycmw2RnhObVAwSGlsMGh5T2hBaHdEQ1BXOXpfZTZsVWhuV0tTT1l0UjVOdmxqUl9PUHR5MmVHeUY0dW93YUtrNl9wOG9DUV9ReEx1dXBfVkZrclRaMTZ0Z3dlN2F3ZDRvYzBleUZrbU0tVldnOUlHaUVhZVlnSE9Tb3pCYnBBTUpCUHlreVhMSGJDNGxmNFFXR1BrTEZHZzVhRlFjdVgtN01xWHJIaTc4dVNvNzFiZC1FUHZ3?oc=5",
-      "description": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound Investor's Business Daily",
-      "publishedAt": "Fri, 11 Dec 2026 15:42:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmNCaG5odjVrVGQ4U2VDaGRjcXhseXRIMS1zbThnUUVINFhuVVhQdVRTejR0dVNMYmdlQWRHSHdNcDhKUDRvVHVjY2t5cUJEa1EzTGNlbV9sZ3lfNzZyYzRqOEctcUROMUlpZWJRR0RkLVdhVGFfT0xoeTVEeVBmOXlmUEdwaU1oSVZxWkktTkozcUpTSVZ6b3JVd0LSAaIBQVVfeXFMTVB5V0ZYc29fTnFCcEZkT2NVbnFxOXIwdDZlSGliZ3EwZzJDbjRRbzM0Zm45bnVUcXlpTjlnTWtyQS1KWU5pbDBZNVRPYkJ4b05KaWY0b2Q0cEZkUmpxOXRpQWJDUTJzN09ZUmdZbHZibTBudlFtaUdEcjFBVjY2RTZsOUZ6Y2RnVGhoMkI1QW1XWl9HT0k5X00zOHRSUV9ob0VB?oc=5",
+      "description": "Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Wed, 16 Dec 2026 17:24:45 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -109,7 +82,7 @@
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
       "description": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
-      "publishedAt": "Thu, 17 Dec 2026 01:28:00 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 12:49:58 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -123,11 +96,11 @@
       "impact": "medium"
     },
     {
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
-      "description": "Oil price falls to lowest since August on US-Iran war peace hopes BBC",
-      "publishedAt": "Fri, 11 Dec 2026 13:53:36 GMT",
+      "title": "Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks - EnergyNow",
+      "source": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYkF0ZDJqLXpNYnd2SUN0LWl0V1A5YXdDSzMwUF9KU0EzZHE1QzZLLXpudkdSSmlmbkpmTlNpS3hDVE40R3lJcllEMEY3WTlsR2hJOGtqY3o3ZnhYdzExX2s4bU9wZ0xjb1ZRazVLT3hQMXBGSFJySlFNNWZCR2tjS0lMemx2Q1NWLVYzSFhhblVmZGZmMVlUSE5vSHQwT1pFRUNYeWV2bXJFdGJtLTQ4RFFLMEJpMVQ2QWV4UFZZWVd5SEMxU0JFbW5QQUsxLVViMVFJ?oc=5",
+      "description": "Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks EnergyNow",
+      "publishedAt": "Fri, 18 Dec 2026 11:32:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -145,7 +118,34 @@
       "source": "Breakingviews",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2lBNVVMc05GcWVWbUJjQ2hFb3pHR0FVdkpoZ0RwR0x3dlByZ21tZGxuZ2gyMjNERDNjcHZjSk1KRXYzRVU0STExYUFiM2hKUkJSNVc3dVktR2lQcVYzZ0pFaWxRa29CMUZUa1NvRU9VTXgyZERiSkxXSFhpWFIzejNNNlpiT1pzbWVrTnl4SzAwbFdWSWpxYmJvOA?oc=5",
       "description": "Oil prices will peak in 2027 – and then crash | Reuters Breakingviews",
-      "publishedAt": "Tue, 15 Dec 2026 07:07:21 GMT",
+      "publishedAt": "Tue, 15 Dec 2026 07:03:43 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of December 17, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uZU9GWjJBLVNkZW5XcS0xcFhZQVhXazIxZXVpMnE1U2IySVk2eTQ4NHBRWDZEYkNmS0JMWFBSTGN6bVA0OE1mQnpBejlyVlZUMGV1STJud0J5YjhnQkdDSXhR?oc=5",
+      "description": "Current price of oil as of December 17, 2026 Fortune",
+      "publishedAt": "Thu, 17 Dec 2026 12:00:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Iran's Escalation Threatens to Send Oil Prices Even Higher - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkNjeWRWQmUxalliSkgxellHMkpwS1FYSUlUUDVncGhFU1ZvMVQyZlN5VTRKcG9xQ2NyTFhjRHd5VlBRSzZpcExuQXRISURfSXplYmp2QXU0TERlaDhVZm9scUpFN1p4NTJBcEY1X252SHF3VDlqcHNtam53U0EzUzI5elRPamJnczJYR2hqLUxubW5idWdONkxsZks1bG1qNWfSAacBQVVfeXFMTlVib05TMmJfeHp3VmkycXlQM1pYWWdpOC1pZ2lEclhPenFzZnRqdDFzamIxd0lUUWVlRnZ1cDJzbkswd3Bjc2Q4NnV1ZzJabVlUYUdUVzhQNFNxeU5UaG02elY5VlU0SlVlckxBWUJtMmNtWmxuZTk3VG1obEZMSHdFRFFBLXhGTGhQTlBlQU9BRDAyWDdQR3pIUm1aQkhiUmMyUnhObjQ?oc=5",
+      "description": "Iran's Escalation Threatens to Send Oil Prices Even Higher Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil prices rise 3% on Middle East tanker attacks - CNBC",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vdDIyanNxM1hHUHVZWGwzRTZvNlAtaWhrU2RyQ2hDX2tqempSN3h4UmIxeDFVeHhjTko3RFluVG5wSndxV0NKMUVkMjdfajZNeGIwWnBmRzZPd2NzTEpPa2x0a0oxTE9qNnZQNm1HckVzMXVSV1N30gF8QVVfeXFMUHIwc3ZIaUNVMktyOGR2ai1DUS1vM2RzV3B0ekJCSDJQa181TFBCMW1ZeUJTVk1JeThyNkhSeVMyeTVweEN4QkJsVm1qeDNyVl9BbWJYc1g2TGgtd014cm84WW82MkFCSVgwMkZqbkhBUFZoRXZ4TVFCaXIxaw?oc=5",
+      "description": "Oil prices rise 3% on Middle East tanker attacks CNBC",
+      "publishedAt": "Wed, 16 Dec 2026 03:32:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
