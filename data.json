@@ -1,70 +1,70 @@
 {
-  "generatedAt": "2026-12-19 09:48 UTC",
+  "generatedAt": "2026-12-20 09:51 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
-    "regular": 149.9,
-    "premium": 167.9,
-    "diesel": 160.4
+    "regular": 148.9,
+    "premium": 166.9,
+    "diesel": 159.4
   },
   "history": {
     "labels": [
-      "Dec 19"
+      "Dec 20"
     ],
     "regular": [
-      149.9
+      148.9
     ],
     "premium": [
-      167.9
+      166.9
     ],
     "diesel": [
-      160.4
+      159.4
     ]
   },
   "prediction": {
     "labels": [
-      "Dec 20",
       "Dec 21",
       "Dec 22",
       "Dec 23",
       "Dec 24",
       "Dec 25",
-      "Dec 26"
+      "Dec 26",
+      "Dec 27"
     ],
     "regular": [
-      149.9,
-      149.9,
-      149.9,
-      149.9,
-      149.9,
-      149.9,
-      149.9
+      148.9,
+      148.9,
+      148.9,
+      148.9,
+      148.9,
+      148.9,
+      148.9
     ],
     "premium": [
-      167.9,
-      167.9,
-      167.9,
-      167.9,
-      167.9,
-      167.9,
-      167.9
+      166.9,
+      166.9,
+      166.9,
+      166.9,
+      166.9,
+      166.9,
+      166.9
     ],
     "diesel": [
-      160.4,
-      160.4,
-      160.4,
-      160.4,
-      160.4,
-      160.4,
-      160.4
+      159.4,
+      159.4,
+      159.4,
+      159.4,
+      159.4,
+      159.4,
+      159.4
     ]
   },
   "news": [
     {
-      "title": "Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices - Crude Oil Prices Today | OilPrice.com",
+      "title": "Iran's Escalation Threatens to Send Oil Prices Even Higher - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmNCaG5odjVrVGQ4U2VDaGRjcXhseXRIMS1zbThnUUVINFhuVVhQdVRTejR0dVNMYmdlQWRHSHdNcDhKUDRvVHVjY2t5cUJEa1EzTGNlbV9sZ3lfNzZyYzRqOEctcUROMUlpZWJRR0RkLVdhVGFfT0xoeTVEeVBmOXlmUEdwaU1oSVZxWkktTkozcUpTSVZ6b3JVd0LSAaIBQVVfeXFMTVB5V0ZYc29fTnFCcEZkT2NVbnFxOXIwdDZlSGliZ3EwZzJDbjRRbzM0Zm45bnVUcXlpTjlnTWtyQS1KWU5pbDBZNVRPYkJ4b05KaWY0b2Q0cEZkUmpxOXRpQWJDUTJzN09ZUmdZbHZibTBudlFtaUdEcjFBVjY2RTZsOUZ6Y2RnVGhoMkI1QW1XWl9HT0k5X00zOHRSUV9ob0VB?oc=5",
-      "description": "Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Wed, 16 Dec 2026 17:24:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkNjeWRWQmUxalliSkgxellHMkpwS1FYSUlUUDVncGhFU1ZvMVQyZlN5VTRKcG9xQ2NyTFhjRHd5VlBRSzZpcExuQXRISURfSXplYmp2QXU0TERlaDhVZm9scUpFN1p4NTJBcEY1X252SHF3VDlqcHNtam53U0EzUzI5elRPamJnczJYR2hqLUxubW5idWdONkxsZks1bG1qNWfSAacBQVVfeXFMTlVib05TMmJfeHp3VmkycXlQM1pYWWdpOC1pZ2lEclhPenFzZnRqdDFzamIxd0lUUWVlRnZ1cDJzbkswd3Bjc2Q4NnV1ZzJabVlUYUdUVzhQNFNxeU5UaG02elY5VlU0SlVlckxBWUJtMmNtWmxuZTk3VG1obEZMSHdFRFFBLXhGTGhQTlBlQU9BRDAyWDdQR3pIUm1aQkhiUmMyUnhObjQ?oc=5",
+      "description": "Iran's Escalation Threatens to Send Oil Prices Even Higher Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -78,20 +78,11 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "description": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
-      "publishedAt": "Thu, 17 Dec 2026 12:49:58 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "BOE Report Daily Wrap – Oil prices tumble more than 6%, B.C. unveils new royalty framework and Greenfire shareholder challenges Strathcona deal - BOE Report",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - BOE Report",
       "source": "BOE Report",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU3Vzd0JQMXdONVNnd2Q2RkM2TkhjX3M3d3pYVy1iaExFVVllYy1QR0ExOUgwZkJvUDVJZEFwSjBLeVI3a2hCN0FkOHJMM1hpYTZQOXBjZkwzTzdvcFJxZkFld1A4cU9Udm1Ld25sYVZhWjZXeDJKSkU5bWpybzBJaHFPaUloN3RWYmdsMVFVUU9zTGRRMmEyYWM1eU9WSWdhczM5bGsyTmRuY2luck5BNVctd1pDREhEYTRKYjZkY0dadEc3QWNjSzRxWnY3LVBoRUZtd1dLSktaWGlsT0xjeTF4eVVhT1hwVHl4RmthZ1FPZkdUeTAtUFNBMWlQdGd3UlHSAYcCQVVfeXFMUEpNOXNQYk44MDlfeUdYOVk5dmo2OGs4aHFra01Fb0FuUkZBanBmT2lLVHdTaDEycjJrNlZIakNCc0VUdHdBN01ZQlZLbUNCX1hrem82TGtfT3Y0ZnQwYm1JcTFJVmo4czBYOUU4Nll1eE40TEJ0R2hXMlV6OFFQdG85ajc4ZFZtTjlGbUFoYU85VUJFOGotYXBoMnVvR2VRRGh4bHNYdUdPckx5WDc1QkhqbmpveU56SWQwQkRxRGNoMWxrUHdZbTdycl96QnJpLVQ1UXlwVlJwUDZXNy1WY1RHeEhtNk9JSEdEa0lQZnItNXdFdExEU0ZreGR6aGVFd1lTT01mS0k?oc=5",
-      "description": "BOE Report Daily Wrap – Oil prices tumble more than 6%, B.C. unveils new royalty framework and Greenfire shareholder challenges Strathcona deal BOE Report",
-      "publishedAt": "Sat, 12 Dec 2026 13:23:31 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9pMThuanp4UmE1VWF5eW9RMFNaeFpBN2xjaTgtQ25Cb3dxZExQNW1qWVFTcUlEMWRtTDRrWjhwSG1vRG13QlVPM0F6R0FoQWZOTVFuUXhtZFM0UGRtSm5VV2xpQnpNS0xlcmc0czhPOElXaEFYTkk3eFUzbEZvNVNPNWRWY1duRy1tS0ZEbmVHOUpNRVB1Sms3Nkh4NVNoUDBoQkhQeTRKUEHSAbABQVVfeXFMTzJCNVZCRzJXWTlBRWYwN2pjLWFsckhZRm04Tnd2d3RPa2ZnOFk2STAzdHNCTl9BQkJEaXpHVGNQbXpRLV80Z3oyVTMzbXpLODhUa3VnQVpCYmt1NGdGT2I4aTNnM2xjMkM5NlVzSFFpc1hjdk1Za1FPcTMycEVIR1lPUjNxcm5KcVZHSW1NUkJUbWx5V2IzQnBZY1g0OGxrM2VQZ0wxcUozcVV3M3RzZzU?oc=5",
+      "description": "Oil prices extend gains as Middle East tanker attacks fan supply concerns BOE Report",
+      "publishedAt": "Thu, 17 Dec 2026 06:55:10 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -101,6 +92,24 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYkF0ZDJqLXpNYnd2SUN0LWl0V1A5YXdDSzMwUF9KU0EzZHE1QzZLLXpudkdSSmlmbkpmTlNpS3hDVE40R3lJcllEMEY3WTlsR2hJOGtqY3o3ZnhYdzExX2s4bU9wZ0xjb1ZRazVLT3hQMXBGSFJySlFNNWZCR2tjS0lMemx2Q1NWLVYzSFhhblVmZGZmMVlUSE5vSHQwT1pFRUNYeWV2bXJFdGJtLTQ4RFFLMEJpMVQ2QWV4UFZZWVd5SEMxU0JFbW5QQUsxLVViMVFJ?oc=5",
       "description": "Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks EnergyNow",
       "publishedAt": "Fri, 18 Dec 2026 11:32:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "description": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
+      "publishedAt": "Thu, 17 Dec 2026 12:49:58 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of December 17, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uZU9GWjJBLVNkZW5XcS0xcFhZQVhXazIxZXVpMnE1U2IySVk2eTQ4NHBRWDZEYkNmS0JMWFBSTGN6bVA0OE1mQnpBejlyVlZUMGV1STJud0J5YjhnQkdDSXhR?oc=5",
+      "description": "Current price of oil as of December 17, 2026 Fortune",
+      "publishedAt": "Thu, 17 Dec 2026 12:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -123,20 +132,11 @@
       "impact": "medium"
     },
     {
-      "title": "Current price of oil as of December 17, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uZU9GWjJBLVNkZW5XcS0xcFhZQVhXazIxZXVpMnE1U2IySVk2eTQ4NHBRWDZEYkNmS0JMWFBSTGN6bVA0OE1mQnpBejlyVlZUMGV1STJud0J5YjhnQkdDSXhR?oc=5",
-      "description": "Current price of oil as of December 17, 2026 Fortune",
-      "publishedAt": "Thu, 17 Dec 2026 12:00:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Iran's Escalation Threatens to Send Oil Prices Even Higher - Crude Oil Prices Today | OilPrice.com",
+      "title": "Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices - Crude Oil Prices Today | OilPrice.com",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkNjeWRWQmUxalliSkgxellHMkpwS1FYSUlUUDVncGhFU1ZvMVQyZlN5VTRKcG9xQ2NyTFhjRHd5VlBRSzZpcExuQXRISURfSXplYmp2QXU0TERlaDhVZm9scUpFN1p4NTJBcEY1X252SHF3VDlqcHNtam53U0EzUzI5elRPamJnczJYR2hqLUxubW5idWdONkxsZks1bG1qNWfSAacBQVVfeXFMTlVib05TMmJfeHp3VmkycXlQM1pYWWdpOC1pZ2lEclhPenFzZnRqdDFzamIxd0lUUWVlRnZ1cDJzbkswd3Bjc2Q4NnV1ZzJabVlUYUdUVzhQNFNxeU5UaG02elY5VlU0SlVlckxBWUJtMmNtWmxuZTk3VG1obEZMSHdFRFFBLXhGTGhQTlBlQU9BRDAyWDdQR3pIUm1aQkhiUmMyUnhObjQ?oc=5",
-      "description": "Iran's Escalation Threatens to Send Oil Prices Even Higher Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmNCaG5odjVrVGQ4U2VDaGRjcXhseXRIMS1zbThnUUVINFhuVVhQdVRTejR0dVNMYmdlQWRHSHdNcDhKUDRvVHVjY2t5cUJEa1EzTGNlbV9sZ3lfNzZyYzRqOEctcUROMUlpZWJRR0RkLVdhVGFfT0xoeTVEeVBmOXlmUEdwaU1oSVZxWkktTkozcUpTSVZ6b3JVd0LSAaIBQVVfeXFMTVB5V0ZYc29fTnFCcEZkT2NVbnFxOXIwdDZlSGliZ3EwZzJDbjRRbzM0Zm45bnVUcXlpTjlnTWtyQS1KWU5pbDBZNVRPYkJ4b05KaWY0b2Q0cEZkUmpxOXRpQWJDUTJzN09ZUmdZbHZibTBudlFtaUdEcjFBVjY2RTZsOUZ6Y2RnVGhoMkI1QW1XWl9HT0k5X00zOHRSUV9ob0VB?oc=5",
+      "description": "Dallas Fed America's Oil Patch Is No Longer Chasing Higher Prices Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Wed, 16 Dec 2026 17:24:45 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
