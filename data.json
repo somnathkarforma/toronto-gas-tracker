@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 10:57 UTC",
+  "generatedAt": "2026-12-23 11:05 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
     "regular": 148.9,
@@ -8,7 +8,7 @@
   },
   "history": {
     "labels": [
-      "Dec 22"
+      "Dec 23"
     ],
     "regular": [
       148.9
@@ -22,13 +22,13 @@
   },
   "prediction": {
     "labels": [
-      "Dec 23",
       "Dec 24",
       "Dec 25",
       "Dec 26",
       "Dec 27",
       "Dec 28",
-      "Dec 29"
+      "Dec 29",
+      "Dec 30"
     ],
     "regular": [
       148.9,
@@ -60,29 +60,11 @@
   },
   "news": [
     {
-      "title": "Oil prices rise 3% on Middle East tanker attacks - CNBC",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vdDIyanNxM1hHUHVZWGwzRTZvNlAtaWhrU2RyQ2hDX2tqempSN3h4UmIxeDFVeHhjTko3RFluVG5wSndxV0NKMUVkMjdfajZNeGIwWnBmRzZPd2NzTEpPa2x0a0oxTE9qNnZQNm1HckVzMXVSV1N30gF8QVVfeXFMUHIwc3ZIaUNVMktyOGR2ai1DUS1vM2RzV3B0ekJCSDJQa181TFBCMW1ZeUJTVk1JeThyNkhSeVMyeTVweEN4QkJsVm1qeDNyVl9BbWJYc1g2TGgtd014cm84WW82MkFCSVgwMkZqbkhBUFZoRXZ4TVFCaXIxaw?oc=5",
-      "description": "Oil prices rise 3% on Middle East tanker attacks CNBC",
-      "publishedAt": "Wed, 16 Dec 2026 03:32:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
       "title": "Current price of oil as of December 16, 2026 - Fortune",
       "source": "Fortune",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVFRGbEZiZEs5akdsMng0UzVSVDJvaWgtZ3ByNkRDNWgwczZrOThkOFZTeERIRE80WG1jbXl1ME4xNF80MFlXMC1fVXUwQURUeHBTNndRMWkzWW1BMWpiVG93?oc=5",
       "description": "Current price of oil as of December 16, 2026 Fortune",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm?oc=5",
-      "description": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks WSJ",
-      "publishedAt": "Tue, 15 Dec 2026 20:57:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -96,29 +78,38 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+      "title": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
       "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "description": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
-      "publishedAt": "Thu, 17 Dec 2026 12:49:58 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "description": "Oil prices fall after Trump says no immediate plan on Iran Reuters",
+      "publishedAt": "Wed, 23 Dec 2026 09:29:31 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
     {
-      "title": "Oil Prices Hold Steady as Middle East Supply Risks Offset Global Oversupply Concerns - EnergyNow",
-      "source": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW1CMzJrSmpFRGFudm5WTU04NEczbHVBZi1DXzVTMTRmaS1tdXhaYmxMQ0ZtTXptWTMxMEwxU0hWUENHdGFuR21rZmstNmxsU0ptaFB3OFZnMU8tYmd6eEh3NHVUR2pWcldLbU1zRHdPNld1LXJrejNyWTM2SGZyRGxLcF96bkdBcVZIZ2tueXl4cENFM0RLWWFRLUpDZEdFTWNKVi0tR1pUNE1raVByLWFMRDI?oc=5",
-      "description": "Oil Prices Hold Steady as Middle East Supply Risks Offset Global Oversupply Concerns EnergyNow",
-      "publishedAt": "Mon, 21 Dec 2026 17:48:47 GMT",
+      "title": "On-going attacks resurrect the risk premium in oil prices - Oil & Gas Journal",
+      "source": "Oil & Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWwyV0RjYXNaVVJpT2F3REs2T0NGM0FoQlhLLVR3Q3JpeExtX2piRVNDaTJTWk1ENGdJODdKY2ZxMUJZUE9VY1NaN2tnb0EyOGZKTXYtRmFxcWFGd2NGNWhDMmQ0V0dXTEtXTlZZNUduZjFZNXp2VkRCVVhBR1hndW54YmhxTmxRTFh6MVQ1QzlQdjUtY0xkLTU2TnQya3JIOUlxUU9uM19wU1F2V0ROczRTNlJxRU4yWkZXLU94Zm9CUDJ2VGpJRA?oc=5",
+      "description": "On-going attacks resurrect the risk premium in oil prices Oil & Gas Journal",
+      "publishedAt": "Sat, 19 Dec 2026 00:37:26 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
     {
-      "title": "Oil prices up as Middle East attacks stoke supply uncertainty - BOE Report",
-      "source": "BOE Report",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHNBZE1JcC1Wek1TVjhOcTJKUUxzU0NtY2dwYVAtaGFBT0xMWHpINVc2eS1Halc2TmFadTFxOE13ZmMwamQ4YXZRbzBIWnVPWnE1eTZZcjIwNWFfbjhoX1RIMkxPbks5Nl9EaTlreVRhZVE2N2NnMDdpc0RoX1BwdDh0ODRCN1VrSzhJTjlrYzlOTlE0OEdLc3VlV1NlOGVB0gGgAUFVX3lxTE9Ec0FkTUlwLVZ6TVNWOE5xMkpRTHNTQ21jZ3BhUC1oYUFPTExYekg1VzZ5LUdqVzZOYVp1MXE4TXdmYzBqZDhhdlFvMEhadU9acTV5NllyMjA1YV9uOGhfVEgyTE9uSzk2X0RpOWt5VGFlUTY3Y2cwN2lzRGhfUHB0OHQ4NEI3VWtLOElOOWtjOU5OUTQ4R0tzdWVXU2U4ZUE?oc=5",
-      "description": "Oil prices up as Middle East attacks stoke supply uncertainty BOE Report",
-      "publishedAt": "Mon, 21 Dec 2026 12:55:27 GMT",
+      "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
+      "description": "Oil Prices Rise as Middle East Shipping Risks Escalate WSJ",
+      "publishedAt": "Tue, 22 Dec 2026 20:10:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
+      "description": "Oil prices rise as Middle East tanker attacks revive supply concerns CNBC",
+      "publishedAt": "Thu, 17 Dec 2026 02:37:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -132,20 +123,29 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
       "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "description": "Oil prices fall to four-month low as demand worries outweigh shipping threats Reuters",
-      "publishedAt": "Tue, 15 Dec 2026 19:30:24 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "description": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
+      "publishedAt": "Thu, 17 Dec 2026 12:49:58 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
     {
-      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
-      "description": "Oil prices rise as Middle East tanker attacks revive supply concerns CNBC",
-      "publishedAt": "Thu, 17 Dec 2026 02:37:00 GMT",
+      "title": "Current price of oil as of December 18, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43eGdqUDVkZmpfZmUwR1VTdlhVUEVKZmVoZzd4MFBvaDA2WFhuYU4yNHFzeGZ5MlRRNlZVdm5oNWtrcGw0MUd6RjdYakxNamllWFp2OUZmZDNsbTRjcVVFMVl3?oc=5",
+      "description": "Current price of oil as of December 18, 2026 Fortune",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Iran's Escalation Threatens to Send Oil Prices Even Higher - Crude Oil Prices Today | OilPrice.com",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkNjeWRWQmUxalliSkgxellHMkpwS1FYSUlUUDVncGhFU1ZvMVQyZlN5VTRKcG9xQ2NyTFhjRHd5VlBRSzZpcExuQXRISURfSXplYmp2QXU0TERlaDhVZm9scUpFN1p4NTJBcEY1X252SHF3VDlqcHNtam53U0EzUzI5elRPamJnczJYR2hqLUxubW5idWdONkxsZks1bG1qNWfSAacBQVVfeXFMTlVib05TMmJfeHp3VmkycXlQM1pYWWdpOC1pZ2lEclhPenFzZnRqdDFzamIxd0lUUWVlRnZ1cDJzbkswd3Bjc2Q4NnV1ZzJabVlUYUdUVzhQNFNxeU5UaG02elY5VlU0SlVlckxBWUJtMmNtWmxuZTk3VG1obEZMSHdFRFFBLXhGTGhQTlBlQU9BRDAyWDdQR3pIUm1aQkhiUmMyUnhObjQ?oc=5",
+      "description": "Iran's Escalation Threatens to Send Oil Prices Even Higher Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
