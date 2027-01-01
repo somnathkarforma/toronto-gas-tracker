@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-31 11:50 UTC",
+  "generatedAt": "2027-01-01 12:03 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
-    "regular": 145.9,
-    "premium": 163.9,
-    "diesel": 156.4
+    "regular": 144.9,
+    "premium": 162.9,
+    "diesel": 155.4
   },
   "history": {
     "labels": [
-      "Dec 31"
+      "Jan 01"
     ],
     "regular": [
-      145.9
+      144.9
     ],
     "premium": [
-      163.9
+      162.9
     ],
     "diesel": [
-      156.4
+      155.4
     ]
   },
   "prediction": {
     "labels": [
-      "Jan 01",
       "Jan 02",
       "Jan 03",
       "Jan 04",
       "Jan 05",
       "Jan 06",
-      "Jan 07"
+      "Jan 07",
+      "Jan 08"
     ],
     "regular": [
-      145.9,
-      145.9,
-      145.9,
-      145.9,
-      145.9,
-      145.9,
-      145.9
+      144.9,
+      144.9,
+      144.9,
+      144.9,
+      144.9,
+      144.9,
+      144.9
     ],
     "premium": [
-      163.9,
-      163.9,
-      163.9,
-      163.9,
-      163.9,
-      163.9,
-      163.9
+      162.9,
+      162.9,
+      162.9,
+      162.9,
+      162.9,
+      162.9,
+      162.9
     ],
     "diesel": [
-      156.4,
-      156.4,
-      156.4,
-      156.4,
-      156.4,
-      156.4,
-      156.4
+      155.4,
+      155.4,
+      155.4,
+      155.4,
+      155.4,
+      155.4,
+      155.4
     ]
   },
   "news": [
@@ -69,11 +69,20 @@
       "impact": "medium"
     },
     {
-      "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years - CNBC",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes - CNBC",
       "source": "CNBC",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
-      "description": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years CNBC",
+      "description": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC",
       "publishedAt": "Thu, 31 Dec 2026 08:40:01 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Oil down 3% as US inventories rise, prices still up sharply for year - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
+      "description": "Oil down 3% as US inventories rise, prices still up sharply for year Reuters",
+      "publishedAt": "Wed, 30 Dec 2026 20:00:52 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -96,11 +105,29 @@
       "impact": "medium"
     },
     {
-      "title": "Oil down 3% as US inventories rise, prices still up sharply for year - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
-      "description": "Oil down 3% as US inventories rise, prices still up sharply for year Reuters",
-      "publishedAt": "Wed, 30 Dec 2026 19:49:48 GMT",
+      "title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 - BNN Bloomberg",
+      "source": "BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5",
+      "description": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 BNN Bloomberg",
+      "publishedAt": "Thu, 31 Dec 2026 19:31:41 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of December 31, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5",
+      "description": "Current price of oil as of December 31, 2026 Fortune",
+      "publishedAt": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel - CNN",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITmNZUE9ueFMtMGpncjNJXzN1SWNZM3NpOEo5V3lPQmFYdVl1LVFQVldCenVDNEZpTDJDeGRoVF9QQmRDdGk2TllaZHk0aV8yN2ZSTEFtNHZUN2lxX2Iwa3lOYm9KWWd6MUVWNjE5SUNxUQ?oc=5",
+      "description": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel CNN",
+      "publishedAt": "Thu, 31 Dec 2026 10:06:59 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -114,38 +141,11 @@
       "impact": "medium"
     },
     {
-      "title": "Current price of oil as of December 30, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ibkJFLTJJMDhUQ1dmRjd0QV9EVmVYUEhpeGZzVnhnQjZSdHdOa21EdlpvQVpvTm5vWnMyQ0tGQU4xZDV5aWE0TG1XRnVGVXFXN1pLd0dIY0xrODNxdkEtQTJB?oc=5",
-      "description": "Current price of oil as of December 30, 2026 Fortune",
-      "publishedAt": "Wed, 30 Dec 2026 13:15:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil prices seen easing in 2027 as supply set to grow : Reuters poll - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeHF3bjlrUHVxd2JRMkV4emZJQm9SQldEbllvV0QwQjA5dDNJZnBUQXVhODVUTHVuQzVCTzc1QkpJQ3RQaWUyZ0p1TUR5NFR4NVVPRjdwSG1ueDV3NjVLMThXZHpVbzRWa242WWwtMThoSzBPQVFYNzNfMUFCb3RwYlRR?oc=5",
-      "description": "Oil prices seen easing in 2027 as supply set to grow : Reuters poll Yahoo! Finance Canada",
-      "publishedAt": "Thu, 31 Dec 2026 11:14:46 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Trump Strikes Cuba; Oil Prices Fall For Now - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaC1zVFg1TDFIbVJkRl9ZT19aclBqMDgwSEpjRk9tZFNpZkR6cFpPX2JnUUZHNmllOTN3cGo0a1JEem5RM3M2akVMTTZMUmRMeVFfeU5sVnlYdGVxRTIwcTlOZ290OENnT1RKRE9LM2tHT0s0bGs0N2tZRkxsRFlwcm5SMlZOZXFPeEFyU1phRG9XNHo5OU5qemMtbVlIdkZq?oc=5",
-      "description": "Trump Strikes Cuba; Oil Prices Fall For Now Investor's Business Daily",
-      "publishedAt": "Mon, 28 Dec 2026 17:18:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes - Crude Oil Prices Today | OilPrice.com",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV203TFRDTS02VUFvcDZ6UG5GZFJwdUFwZUd0Rjg4d3ZBSFZOZnJNVGoxcjZpbWM4XzZxSk03RDNwTjBQcDlDNFVnVWdtdm5GMzlyTGV1MGItTERsSW9MajhZZ1A0NGxCSjM0ZHp4NE51OXFBZmZNeFZrTkZ4aTlWdEdITGRFSmg0bjRxcFdVczJWWF90RnhNUWs1MGdKTThlck9OS2N0cWRPMEHSAbABQVVfeXFMTjdkUy10QnVOcDBQV1Q0MzNfSllnRkxuQmJ1MFg0Ylg5SDBOd1pvaG1LMGRlUkt5RV9wVUlhaXBxSVpEd1dQWkpBRnJFLVdBN3M5d2xCY3B6NC1HZm5iaVEwTGo4enAtZVlObVZhWG9GY1VmMmdOYWxmdkJCSTgtNHdKRVZBTnNBQURzUDI3VWx1RHFNWE5MUjNtWTFFbWw4SGR5QmprR2s5TzRJVVM4Nmw?oc=5",
-      "description": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "Thu, 31 Dec 2026 07:48:32 GMT",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran - The Guardian",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5",
+      "description": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran The Guardian",
+      "publishedAt": "Thu, 31 Dec 2026 17:04:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     }
