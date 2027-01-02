@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2027-01-01 12:03 UTC",
+  "generatedAt": "2027-01-02 11:01 UTC",
   "priceSource": "CityNews Toronto & GTA (En-Pro)",
   "latest": {
-    "regular": 144.9,
-    "premium": 162.9,
-    "diesel": 155.4
+    "regular": 151.9,
+    "premium": 169.9,
+    "diesel": 162.4
   },
   "history": {
     "labels": [
-      "Jan 01"
+      "Jan 02"
     ],
     "regular": [
-      144.9
+      151.9
     ],
     "premium": [
-      162.9
+      169.9
     ],
     "diesel": [
-      155.4
+      162.4
     ]
   },
   "prediction": {
     "labels": [
-      "Jan 02",
       "Jan 03",
       "Jan 04",
       "Jan 05",
       "Jan 06",
       "Jan 07",
-      "Jan 08"
+      "Jan 08",
+      "Jan 09"
     ],
     "regular": [
-      144.9,
-      144.9,
-      144.9,
-      144.9,
-      144.9,
-      144.9,
-      144.9
+      151.9,
+      151.9,
+      151.9,
+      151.9,
+      151.9,
+      151.9,
+      151.9
     ],
     "premium": [
-      162.9,
-      162.9,
-      162.9,
-      162.9,
-      162.9,
-      162.9,
-      162.9
+      169.9,
+      169.9,
+      169.9,
+      169.9,
+      169.9,
+      169.9,
+      169.9
     ],
     "diesel": [
-      155.4,
-      155.4,
-      155.4,
-      155.4,
-      155.4,
-      155.4,
-      155.4
+      162.4,
+      162.4,
+      162.4,
+      162.4,
+      162.4,
+      162.4,
+      162.4
     ]
   },
   "news": [
@@ -78,6 +78,15 @@
       "impact": "medium"
     },
     {
+      "title": "Oil prices set to rise on renewed Iran strikes, analysts say - Politico",
+      "source": "Politico",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
+      "description": "Oil prices set to rise on renewed Iran strikes, analysts say Politico",
+      "publishedAt": "Sat, 02 Jan 2027 00:57:00 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
       "title": "Oil down 3% as US inventories rise, prices still up sharply for year - Reuters",
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
@@ -96,29 +105,11 @@
       "impact": "medium"
     },
     {
-      "title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks - EnergyNow.com",
-      "source": "EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
-      "description": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks EnergyNow.com",
-      "publishedAt": "Mon, 28 Dec 2026 11:26:00 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
       "title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 - BNN Bloomberg",
       "source": "BNN Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5",
       "description": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026 BNN Bloomberg",
       "publishedAt": "Thu, 31 Dec 2026 19:31:41 GMT",
-      "summary": "Headline to watch for potential pressure on gasoline prices.",
-      "impact": "medium"
-    },
-    {
-      "title": "Current price of oil as of December 31, 2026 - Fortune",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5",
-      "description": "Current price of oil as of December 31, 2026 Fortune",
-      "publishedAt": "Thu, 31 Dec 2026 14:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
@@ -137,6 +128,15 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
       "description": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera",
       "publishedAt": "Thu, 31 Dec 2026 08:58:38 GMT",
+      "summary": "Headline to watch for potential pressure on gasoline prices.",
+      "impact": "medium"
+    },
+    {
+      "title": "Current price of oil as of December 31, 2026 - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5",
+      "description": "Current price of oil as of December 31, 2026 Fortune",
+      "publishedAt": "Thu, 31 Dec 2026 14:00:00 GMT",
       "summary": "Headline to watch for potential pressure on gasoline prices.",
       "impact": "medium"
     },
